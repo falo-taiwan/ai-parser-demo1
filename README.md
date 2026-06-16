@@ -55,8 +55,8 @@ The page includes three color themes for teaching UI variation:
 - `downloads/falo_ai_parser_demo1_v1_draft_resource_pack.zip`: Chrome Extension resource pack.
 - `assets/mops-empty-query.png`: MOPS public query page screenshot.
 - `assets/sidepanel-live-query.png`: Extension side panel with live MOPS result screenshot.
-- `assets/ai-parser-demo-recording-160030.mp4`: browser-friendly H.264 MP4 classroom demo recording.
-- `assets/ai-parser-demo-recording-162652.mp4`: browser-friendly H.264 MP4 classroom demo recording.
+- `assets/ai-parser-demo-recording-160030.mp4`: browser-friendly H.264 MP4 recording for the automated operation workflow.
+- `assets/ai-parser-demo-recording-162652.mp4`: browser-friendly H.264 MP4 recording for multi-company and incomplete company-name resolution.
 
 ## Media Behavior
 
