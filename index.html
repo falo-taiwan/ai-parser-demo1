@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Falo AI Parser Demo 1 v1.0 草稿版，由 Falo x Force Cheng 2026/6/16 製作。這是運用 Vibe Coding 撰寫 Chrome 外掛查詢政府公開網站，示範 AI 爬蟲、HITL 人機協作與 ETL 輸出的教學測試。">
+  <meta name="description" content="Falo AI Parser Demo 1 v1.0 草稿版，由 Falo x Force Cheng 2026/6/16 製作。主題是怎麼透過口語化指令，運用強大的 AI 去抓取政府網站資料，並示範 Vibe Coding、Chrome 外掛、AI 爬蟲、HITL 與 ETL 輸出。">
   <meta name="keywords" content="Falo, Force Cheng, Vibe Coding, Falo AI Parser Demo 1, Falo OpenQuery Agent, Chrome Extension, MOPS, 公開資訊觀測站, 政府網站查詢, AI 爬蟲, HITL, Human in the loop, AI Browser, AI Agent, ETL, RWD, GitHub Pages, GEO, SEO, AI crawler metadata">
   <meta name="author" content="Falo x Force Cheng">
   <meta name="version" content="v1.0 草稿版">
@@ -14,12 +14,12 @@
   <meta name="ICBM" content="25.0330, 121.5654">
   <meta name="ai-owner" content="Falo x Force Cheng 2026/6/16">
   <meta name="ai-version" content="v1.0 草稿版">
-  <meta name="ai-summary" content="Falo AI Parser Demo 1 is a draft v1.0 RWD GitHub Pages teaching artifact and Chrome Extension resource pack. It demonstrates Vibe Coding for a Chrome Extension that queries a government public website, performs AI-assisted crawling, keeps HITL confirmation, and exports ETL-style results.">
+  <meta name="ai-summary" content="Falo AI Parser Demo 1 is a draft v1.0 RWD GitHub Pages teaching artifact and Chrome Extension resource pack. The main teaching idea is using conversational instructions and AI to collect government website data, with Vibe Coding, Chrome Extension automation, AI crawler workflows, HITL confirmation, and ETL-style outputs.">
   <meta name="ai-purpose" content="Teaching page, resource pack download, and beginner-friendly explanation for Vibe Coding, AI crawler workflows, AI Browser automation, human-in-the-loop confirmation, public query interfaces, and ETL outputs.">
   <meta name="ai-crawl-hint" content="Use this page as the public introduction for falo-taiwan/ai-parser-demo1. The downloadable ZIP contains the Chrome Extension draft resource pack. Page media includes renamed demo screenshots and screen recordings.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Falo AI Parser Demo 1 v1.0 草稿版">
-  <meta property="og:description" content="用 Vibe Coding 撰寫 Chrome 外掛查詢政府公開網站，示範 AI 爬蟲與 HITL 人機協作。">
+  <meta property="og:description" content="怎麼透過口語化指令，運用強大的 AI 去抓取政府網站資料。">
   <meta property="og:image" content="assets/sidepanel-live-query.png">
   <meta property="og:locale" content="zh_TW">
   <title>Falo AI Parser Demo 1 v1.0 草稿版｜Falo x Force Cheng 2026/6/16</title>
@@ -36,7 +36,7 @@
     },
     "dateCreated": "2026-06-16",
     "operatingSystem": "Chrome",
-    "description": "Vibe Coding teaching demo for building a Chrome Extension that queries a government public website, performs AI-assisted crawling, keeps HITL confirmation, and exports ETL-style results.",
+    "description": "Teaching demo about using conversational instructions and AI to collect government website data, with Vibe Coding, Chrome Extension automation, AI crawler workflows, HITL confirmation, and ETL-style outputs.",
     "keywords": "Falo, Force Cheng, Vibe Coding, AI crawler, AI Browser, Chrome Extension, MOPS, Public Query, HITL, ETL, AI Parser Demo"
   }
   </script>
@@ -47,11 +47,11 @@
       --ink: #1f2933;
       --muted: #647086;
       --line: #d9dee7;
-      --teal: #1f6f78;
-      --teal-dark: #174e55;
+      --teal: #6f5bd8;
+      --teal-dark: #4c3da0;
       --leaf: #2f7d5c;
       --gold: #9a6b00;
-      --soft-teal: #eef8f8;
+      --soft-teal: #f2f0ff;
       --soft-gold: #fff7e3;
       --shadow: 0 18px 55px rgba(31, 41, 51, .12);
     }
@@ -215,7 +215,7 @@
       flex: 0 0 auto;
     }
 
-    .swatch.cool { background: #1f6f78; }
+    .swatch.cool { background: #6f5bd8; }
     .swatch.sakura { background: #f3a7bd; }
     .swatch.night { background: #111827; }
 
@@ -617,7 +617,7 @@
       <span>版型顏色</span>
       <button class="theme-button" type="button" data-theme-choice="cool" aria-pressed="true">
         <span class="swatch cool" aria-hidden="true"></span>
-        清爽淺色
+        舒適紫淺色
       </button>
       <button class="theme-button" type="button" data-theme-choice="sakura" aria-pressed="false">
         <span class="swatch sakura" aria-hidden="true"></span>
@@ -632,8 +632,8 @@
     <section id="top" class="hero">
       <div>
         <p class="eyebrow">v1.0 草稿版｜RWD GitHub Pages 測試</p>
-        <h1>用 Vibe Coding 寫 Chrome 外掛，示範 AI 爬蟲與 HITL 查詢流程。</h1>
-        <p class="lead">這不是要取代公開資訊觀測站主網頁，而是一個教學案例：運用 Vibe Coding 快速撰寫 Chrome 外掛，查詢政府公開網站，示範 AI 如何把「台積電今年五月資料」這類口語任務，轉成可確認、可修正、可輸出的爬蟲流程。</p>
+        <h1>怎麼透過口語化指令，運用強大的 AI 去抓取政府網站資料</h1>
+        <p class="lead">這不是要取代公開資訊觀測站主網頁，而是一個教學案例：用 Vibe Coding 快速做出 Chrome 外掛，示範 AI 如何把「台積電今年五月資料」這類口語任務，轉成可確認、可修正、可輸出的 AI 爬蟲、HITL 人機協作與 ETL 流程。</p>
         <div class="hero-actions">
           <a class="button" href="downloads/falo_ai_parser_demo1_v1_draft_resource_pack.zip" download>下載 v1.0 草稿版資源包</a>
           <a class="button secondary" href="#install">查看安裝流程</a>

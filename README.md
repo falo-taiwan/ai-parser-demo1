@@ -6,7 +6,7 @@ Purpose: GitHub Pages introduction page and resource package for an AI-assisted 
 
 ## What This Demo Shows
 
-This demo explains how Vibe Coding can be used to build a Chrome Extension that queries a government public website and turns vague human requests, such as "台積電今年五月資料", into a structured and confirmable query plan.
+This demo explains how conversational instructions and AI can be used to query government website data through a Vibe Coding-built Chrome Extension. It turns vague human requests, such as "台積電今年五月資料", into a structured and confirmable query plan.
 
 The point is not to replace the official MOPS website. The point is to teach a human-in-the-loop workflow:
 
@@ -44,7 +44,7 @@ The page explains several computer automation modes:
 
 The page includes three color themes for teaching UI variation:
 
-- Cool light theme.
+- Comfortable purple light theme.
 - Sakura pink light theme.
 - Night dark theme.
 
